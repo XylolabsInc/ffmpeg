@@ -857,6 +857,14 @@ extern const FFCodec ff_h263_v4l2m2m_encoder;
 extern const FFCodec ff_libaom_av1_decoder;
 /* hwaccel hooks only, so prefer external decoders */
 extern const FFCodec ff_av1_decoder;
+extern const FFCodec ff_libtensix_vp9_decoder;
+extern const FFCodec ff_libtensix_h264_decoder;
+extern const FFCodec ff_libtensix_hevc_decoder;
+extern const FFCodec ff_libtensix_av1_decoder;
+extern const FFCodec ff_libtensix_h264_encoder;
+extern const FFCodec ff_libtensix_vp9_encoder;
+extern const FFCodec ff_libtensix_hevc_encoder;
+extern const FFCodec ff_libtensix_av1_encoder;
 extern const FFCodec ff_av1_cuvid_decoder;
 extern const FFCodec ff_av1_d3d12va_encoder;
 extern const FFCodec ff_av1_mediacodec_decoder;
