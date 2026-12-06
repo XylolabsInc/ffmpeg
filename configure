@@ -2033,6 +2033,7 @@ EXTERNAL_LIBRARY_VERSION3_LIST="
     liblensfun
     libopencore_amrnb
     libopencore_amrwb
+    libtensixvideo
     libvo_amrwbenc
     mbedtls
     rkmpp
@@ -2108,7 +2109,6 @@ EXTERNAL_LIBRARY_LIST="
     libssh
     libsvtav1
     libsvtjpegxs
-    libtensixvideo
     libtensorflow
     libtesseract
     libtheora
