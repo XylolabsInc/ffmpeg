@@ -1,6 +1,6 @@
 /*
  * FFmpeg libavcodec encoder wrappers for Tensix Neo NPU via libtensixvideo.
- * Copyright (c) 2026 Xylolabs
+ * Copyright (c) 2026 Jiyong Youn (Xylolabs Inc.)
  *
  * This file is part of FFmpeg.
  *
