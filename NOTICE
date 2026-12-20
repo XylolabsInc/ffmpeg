@@ -1,0 +1,14 @@
+FFmpeg (n9.1-tensix fork)
+
+libtensixvideo codec wrapper additions (libavcodec/libtensix_common.c,
+libavcodec/libtensix_common.h, libavcodec/libtensixdec.c,
+libavcodec/libtensixenc.c):
+Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
+Licensed under the GNU Lesser General Public License version 2.1 or later
+(see COPYING.LGPLv2.1).
+
+Upstream FFmpeg codebase is copyright its contributors and licensed under
+LGPL-2.1+ with optional GPL components (see LICENSE.md and COPYING.*).
+
+Trademarks:
+Independent community project; not affiliated with, endorsed by, or sponsored by Tenstorrent Inc. Tenstorrent, Tensix, Blackhole, and Wormhole are trademarks or registered trademarks of Tenstorrent Inc.
