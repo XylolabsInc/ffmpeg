@@ -6,11 +6,11 @@ This branch is FFmpeg 9.1 with VP9, H.264, HEVC and AV1 decoders and encoders th
 
 ## Quickstart with agents
 
-```sh
-claude "Set up https://github.com/XylolabsInc/ffmpeg by following its doc/agent-quickstart.md"
-```
+Give your coding agent this prompt:
 
-Codex and other coding agents take the same text.
+```text
+Set up https://github.com/XylolabsInc/ffmpeg by following its doc/agent-quickstart.md
+```
 
 ## Slowstart for humans
 

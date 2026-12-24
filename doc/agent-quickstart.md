@@ -1,10 +1,12 @@
 # Set up this FFmpeg fork with a coding agent
 
-```sh
-claude "Set up https://github.com/XylolabsInc/ffmpeg by following its doc/agent-quickstart.md"
+Give your coding agent this prompt:
+
+```text
+Set up https://github.com/XylolabsInc/ffmpeg by following its doc/agent-quickstart.md
 ```
 
-Start it in an empty folder. Codex and other coding agents take the same text.
+Start it in an empty folder.
 
 ## For the agent
 
