@@ -44,9 +44,11 @@ lspci -d 1e52:b140                       # needs the device: one line per Blackh
 Install `libtensixvideo` from [tensix-video](https://github.com/XylolabsInc/tensix-video) first; `configure` requires `tensixvideo >= 0.2.0`. tensix-video pins a commit of this branch as its `third_party/ffmpeg` submodule.
 
 ```sh
-git clone --depth 1 https://github.com/XylolabsInc/tensix-video.git
+git clone --branch v0.2.0 --depth 1 https://github.com/XylolabsInc/tensix-video.git
 make -C tensix-video/libtensixvideo PREFIX="$HOME/.local" install
-git clone --depth 1 --branch n9.1-tensix https://github.com/XylolabsInc/ffmpeg.git && cd ffmpeg
+git init -q ffmpeg && cd ffmpeg
+git fetch -q --depth 1 https://github.com/XylolabsInc/ffmpeg.git 46795294a239d10f66de4a0ff8f3cc3e40a57515
+git checkout -q FETCH_HEAD
 PKG_CONFIG_PATH="$HOME/.local/lib/pkgconfig" ./configure --prefix="$HOME/.local" --enable-version3 --enable-libtensixvideo
 make -j"$(nproc)" && make install
 export PATH="$HOME/.local/bin:$PATH" LD_LIBRARY_PATH="$HOME/.local/lib"
